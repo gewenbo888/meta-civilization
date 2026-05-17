@@ -21,6 +21,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Gewenbo", url: "https://psyverse.fun" }],
   alternates: { canonical: "/", languages: { en: "/", "zh-CN": "/", "x-default": "/" } },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "META-CIVILIZATION · 元文明" }],
     title: "META-CIVILIZATION · 元文明",
     description: "Civilization has begun to study itself. 文明第一次开始研究自己。",
     url: "https://meta-civilization.psyverse.fun/",
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
     locale: "en_US", alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "META-CIVILIZATION",
     description: "Civilization has begun to study itself.",
