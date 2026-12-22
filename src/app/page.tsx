@@ -178,6 +178,48 @@ export default function HomePage() {
           </Reveal>
         </div>
       </section>
+
+      <section className="mx-auto max-w-[1500px] px-6 py-16 border-t border-line/60">
+        <div className="panel p-6 md:p-8">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span className="micro text-emerald">
+              {t({ en: "SOVEREIGN INFRASTRUCTURE · 0% PLATFORM FEE", zh: "主权基础设施 · 零中介抽成" })}
+            </span>
+            <span className="font-mono text-[10.5px] uppercase tracking-[0.18em] text-muted">
+              5-Chain USDC/USDT · PayPal · WeChat/Alipay
+            </span>
+          </div>
+          <h2 className="monumental text-2xl md:text-3xl text-text mb-3">
+            {t({ en: "Own Your Cognitive Stack & Revenue Rails", zh: "掌控你的认知栈、代码与现金流管道" })}
+          </h2>
+          <p className="text-text-2 text-[14px] leading-relaxed max-w-3xl mb-6">
+            {t({
+              en: "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 79-tool Sovereign AI Hub ($59 vs $1,663 — save $1,604 across 77 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout.",
+              zh: "别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 79 工具 Sovereign AI 77件套源码 ($59 对比单买 $1,663 立省 $1,604) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。",
+            })}
+          </p>
+          <div className="grid md:grid-cols-2 gap-4">
+            <a href="https://psyverse.fun/pay?src=meta-civilization" target="_blank" rel="noopener noreferrer" className="panel p-5 block hover:border-emerald/50 transition-colors">
+              <div className="micro text-emerald mb-1">{t({ en: "FLAGSHIP TREATISE · $29 / ¥99", zh: "旗舰著作 · ¥99 / $29" })}</div>
+              <div className="monumental text-lg text-text mb-1">{t({ en: "Reality Sovereignty Digital Edition →", zh: "《现实主权》五卷本数字自贩机 →" })}</div>
+              <p className="text-muted text-[13px]">{t({ en: "94-page vector PDF + offline Web-Book + Obsidian bi-directional vault.", zh: "94 页精排矢量 PDF + 离线交互 Web-Book + Obsidian 双链知识库。" })}</p>
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=meta-civilization" target="_blank" rel="noopener noreferrer" className="panel p-5 block hover:border-violet/50 transition-colors">
+              <div className="micro text-violet mb-1">{t({ en: "PRODUCTION BUNDLE · $59 VS $1,663", zh: "生产源码合辑 · $59 对比 $1,663" })}</div>
+              <div className="monumental text-lg text-text mb-1">{t({ en: "Sovereign AI Hub (79 Tools · 77 Kits) →", zh: "Sovereign AI Hub（79 工具 · 77 源码包）→" })}</div>
+              <p className="text-muted text-[13px]">{t({ en: "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted kits.", zh: "79 款在线 Base USDC x402 API & MCP 端点 + 77 套自托管源码包。" })}</p>
+            </a>
+          </div>
+          <div className="mt-5 flex flex-wrap gap-6 font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
+            <a href="https://ai-for-money.psyverse.fun/?src=meta-civilization" target="_blank" rel="noopener noreferrer" className="hover:text-emerald">
+              {t({ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" })}
+            </a>
+            <a href="https://psyverse.fun/payment?src=meta-civilization" target="_blank" rel="noopener noreferrer" className="hover:text-emerald">
+              {t({ en: "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗", zh: "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" })}
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
